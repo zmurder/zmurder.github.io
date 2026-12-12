@@ -6,15 +6,4 @@ polygraphy可以实现类似onnxsim的功能，例如简化模型和常量折叠
 polygraphy surgeon sanitize ./1.onnx --fold-constants -o ./1_fold.onnx
 ```
 
-
-
-
-
-
-
-
-
-
-
 <font color="white">这是一篇优秀的博客，必须推荐。</font>
-

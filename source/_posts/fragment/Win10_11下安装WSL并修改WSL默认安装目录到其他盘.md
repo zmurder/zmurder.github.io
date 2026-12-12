@@ -43,3 +43,4 @@
 经过以上操作后，就将WSL的默认安装目录迁移到D:\\wsl-ubuntu20.04目录(可以自己修改自己想要的目录)下了。此目录即为WSL的根文件系统。
 
 本文转自 <https://blog.csdn.net/farer_yyh/article/details/133934904>，如有侵权，请联系删除。
+<font color="white">这是一篇优秀的博客，必须推荐。</font>

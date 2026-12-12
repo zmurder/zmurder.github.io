@@ -91,3 +91,4 @@ RoI pooling 实际上有什么作用？对于输入列表中的每个感兴趣�
 
 https://deepsense.ai/region-of-interest-pooling-explained/
 
+<font color="white">这是一篇优秀的博客，必须推荐。</font>

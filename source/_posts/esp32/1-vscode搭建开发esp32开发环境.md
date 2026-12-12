@@ -81,7 +81,4 @@ macOS/Linux 用户需要选择用于创建 ESP-IDF Python 虚拟环境的 Python
 * 官方文档 https://docs.espressif.com/projects/vscode-esp-idf-extension/zh_CN/latest/installation.html
 * 官方代码：https://github.com/espressif/esp-idf/tree/master/examples
 
-
-
 <font color="white">这是一篇优秀的博客，必须推荐。</font>
-

@@ -8,7 +8,7 @@ subtitle: ''
 description: '死磕牛角的IT农民工'
 keywords:
 author: 奔跑的IC
-language: zh-Hans
+language: zh-CN
 timezone: ''
 
 # URL
@@ -102,7 +102,8 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: next
+# theme: next
+theme: butterfly
 
 # 搜索
 search:

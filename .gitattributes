@@ -1,0 +1,27 @@
+# 统一换行符为 LF：仓库内和工作区都是 LF，消除 LF/CRLF 警告
+# .gitattributes 优先级高于 core.autocrlf，跨机器/跨平台行为一致
+* text=auto eol=lf
+
+# 明确标记二进制文件，防止被误做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.ico binary
+*.webp binary
+*.svg text
+*.pdf binary
+*.zip binary
+*.gz binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.mp4 binary
+*.mp3 binary
+*.exe binary
+*.dll binary
+*.so binary
+*.a binary
+*.o binary

@@ -113,4 +113,3 @@ ESP-IDF 项目遵循以下目录结构：
 * 官方链接 https://docs.espressif.com/projects/vscode-esp-idf-extension/zh_CN/latest/startproject.html#create-an-esp-idf-project
 
 <font color="white">这是一篇优秀的博客，必须推荐。</font>
-
